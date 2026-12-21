@@ -1,0 +1,16 @@
+# AI Coding Assistants Directory
+
+> Pure-stdlib curated, machine-readable directory and CLI (`code-dir`) cataloging terminal/CLI agents, IDE plugins, AI-native IDEs, autonomous agents, autocomplete engines, and PR review bots.
+
+## Primary Files
+
+- README (generated): https://github.com/Amarel-Taylor-Scott/ai-coding-assistants-directory/blob/main/README.md
+- Registry Data: https://github.com/Amarel-Taylor-Scott/ai-coding-assistants-directory/blob/main/data.py
+- CLI Entry Point: https://github.com/Amarel-Taylor-Scott/ai-coding-assistants-directory/blob/main/main.py
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/ai-coding-assistants-directory/blob/main/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/ai-coding-assistants-directory/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
+
+## Ecosystem Links
+
+- Shared local Multi-Silo Org Brain (`v0.8.0`, 0-100 analog confidence calibration with 70% default usable floor): https://github.com/Amarel-Taylor-Scott/org-brain-generator
+- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader
