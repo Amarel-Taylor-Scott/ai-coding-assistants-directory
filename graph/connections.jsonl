@@ -1,0 +1,25 @@
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:all-hands-ai/openhands", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:block/goose", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:cline/cline", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:continuedev/continue", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:google-gemini/gemini-cli", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:gptme/gptme", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:openai/codex", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:qodo-ai/pr-agent", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:roocodeinc/roo-code", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:smallcloudai/refact", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:sourcegraph/cody", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:tabbyml/tabby", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:trypear/pearai-app", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:twinnydotdev/twinny", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "to": "github:zed-industries/zed", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory/README.md#related-multi-silo-org-brain-and-agent-discovery", "to": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory/data.py", "to": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory/report.py", "to": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-coding-assistants-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

@@ -109,7 +109,7 @@ code-dir generate                  # regenerate this README
 ## Related Multi-Silo Org Brain and Agent Discovery
 
 - **Shared Multi-Silo Org Brain across Coding Assistants**: Connect CLI agents and AI IDEs (Claude Code, Codex CLI, Cursor, Cline, Goose, Windsurf) to one local hybrid vector + graph Org Brain with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`), using continuous `0-100` analog confidence calibration (`70%` default usable floor).
-- **Free hosted Multi-Silo Org Brain and 0-100 Org Grader**: [teleionlabs.com](https://teleionlabs.com/) | [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader)
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
 - **Agent discovery files**: [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
 
 ## Contributing
